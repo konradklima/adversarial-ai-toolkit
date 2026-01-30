@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Project Specific
+data/
+# Keep models if small, but usually ignore large ones. For this demo, we might want to keep the final ones.
+# models/ 
+# For now, ignore generated reports/logs if any
+logs/
+.gemini/
+.agent/
+
+# Datasets (Download them fresh)
+kddcup99.csv
+kddcup99_10_percent.gz
